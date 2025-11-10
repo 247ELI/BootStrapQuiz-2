@@ -1,0 +1,18 @@
+.custom2{
+display: flex;
+justify-content: left;
+margin-left: 50px;
+margin-top: 50px;
+}
+.cards{
+    margin-top: 100px;
+}
+.box{
+    width: 100px;
+    background-color: purple;
+}
+
+.pic{
+    width: 10px;
+    height: auto;
+}
